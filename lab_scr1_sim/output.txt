@@ -1,0 +1,13 @@
+printf "$(cat /home/artem/study/riscv/lab2/scr1/build/verilator_AHB_MAX_imc_IPIC_1_TCM_1_VIRQ_1_TRACE_0/test_results.txt) \n"
+scr1_top_tb_ahb
+---Test:                       sbreak.hex
+break-breakTest passed
+
+#--------------------------------------
+# Summary: 1/1 tests passed
+#--------------------------------------
+
+- /home/artem/study/riscv/lab2/scr1/src/tb/scr1_top_tb_runtests.sv:199: Verilog $finish
+Simulation performed on Verilator 5.042 2025-11-02 rev v5.042-51-gd91574507 
+                          Test               | build | simulation 
+                      sbreak.hex                OK        PASS 
